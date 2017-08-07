@@ -21,11 +21,11 @@ Welcome to the School-project wiki!
 ### App Design
 
 #### Objective
-Cap is a mobile app that intends to bridge the gap between Professors and Students. Besides offering a fun and social communication platform, the app will also allow Parents to uphold a more active role in their children’s academic success. Cap offers the latest technologies to assist Parents, Professors, and Students on their tasks. Both Parents and Professors can track Student’s progress easily. A professor no longer has to keep track of student’s attendance himself. Thanks to an innovative FAQ system that answers student’s question as if it was a personal message sent by the Teacher, professors no longer have to answer repeatedly the same question from several students. CAP manages Professor’s office hours and lets students book meetings. It organizes all assignments, grades, and become the Professor’s personal assistant. Students will also be reminded of assignments and all due dates. Students can easily manage their group projects using the App’s To Do List, which allows them to divide tasks and assign them to specific students who are part of a group. With upcoming features such as Degree Evaluation, Schedule of all future classes, Credits Transfer evaluation, CAP will provide a revolutionary easy to use the system that ensures students success. In a near future, this mobile/web app will become the number one destination for students and professors who believe that education is supposed to be intriguing and fun, and not a living hell!
+* [Cap is a mobile app that intends to bridge the gap between Professors and Students. Besides offering a fun and social communication platform, the app will also allow Parents to uphold a more active role in their children’s academic success. Cap offers the latest technologies to assist Parents, Professors, and Students on their tasks. Both Parents and Professors can track Student’s progress easily. A professor no longer has to keep track of student’s attendance himself. Thanks to an innovative FAQ system that answers student’s question as if it was a personal message sent by the Teacher, professors no longer have to answer repeatedly the same question from several students. CAP manages Professor’s office hours and lets students book meetings. It organizes all assignments, grades, and become the Professor’s personal assistant. Students will also be reminded of assignments and all due dates. Students can easily manage their group projects using the App’s To Do List, which allows them to divide tasks and assign them to specific students who are part of a group. With upcoming features such as Degree Evaluation, Schedule of all future classes, Credits Transfer evaluation, CAP will provide a revolutionary easy to use the system that ensures students success. In a near future, this mobile/web app will become the number one destination for students and professors who believe that education is supposed to be intriguing and fun, and not a living hell!]
 
 
 #### Audience
-Cap targets Teachers (School Administration), student and student’s parent/ guardian.
+* [Cap targets Teachers (School Administration), student and student’s parent/ guardian.]
 
 #### Experience
 The app will have an easy to use interface.
@@ -37,11 +37,11 @@ The app will have an easy to use interface.
 ### Technical
 
 #### Screens
-#####Welcome page: which will give an overview of the app
-#####Login/Log-on
-#####Homepage/News feed
-######Assignment feed 
-######Announcement
+* [Welcome page: which will give an overview of the app]
+Login/Log-on
+Homepage/News feed
+Assignment feed 
+Announcement
 General question (from student tagged by teacher)
 Sidebar Menu
 List of courses (1st slide)
