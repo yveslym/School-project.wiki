@@ -37,25 +37,26 @@ The app will have an easy to use interface.
 ### Technical
 
 #### Screens
-* [Welcome page: which will give an overview of the app]
-Login/Log-on
-Homepage/News feed
-Assignment feed 
-Announcement
-General question (from student tagged by teacher)
-Sidebar Menu
-List of courses (1st slide)
-Message (2nd slide)
-Message channels
-Course option (3rd slide)
-Setting screen
-Scan code screen (student side)
-Generate daily codeBar screen (teacher side)
-Create New Course screen (teacher side)
+* Welcome page: which will give an overview of the app
+* Login/Log-on
+* Homepage/News feed
+  * Assignment feed 
+  * Announcement
+  * General question (from student tagged by teacher)
+* Sidebar Menu
+  * List of courses (1st slide)
+  * Message (2nd slide)
+  * Message channels
+  * Course option (3rd slide)
+* Setting screen
+* Scan code screen (student side)
+* Generate daily code bar screen (teacher side)
+* Create New Course screen (teacher side)
 
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Code bar api
+* Callandar api
 
 #### Views, View Controllers, and other Classes
 * Views
