@@ -60,14 +60,94 @@ The app will have an easy to use interface.
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Home Page feedback table view
 * View Controllers
-  * [list all view controllers you will need]
+  * Login View Controller
+   * Page contain email and password text field 
+   * Segment controller to choose between teacher and student
+   * Enter button
+   * Registration button
+ * Registration view controller
+   * First name and last name text field
+   * Email and password text field
+   * Username text field
+   * Verification password text field
+   * email alert label and wrongPWAlert label
+   * Method to check if password and verification password match
+ * Welcome view controller
+ * homePage view controller
+ * HomePage table View Controller
+ * sidebar view Controller
+ * Message View Controller
+ * List of Classes View Controller
+ * Course option View Controller
+ * Setting View Controller
+ * Generate bar code View Controller
+ * Scan Barcode View Controller
+ * Create new course View Controller
+
+
 * Other Classes
-  * [list any other classes you will need]
+  * StudentService
+    * Create student
+    * Login student
+    * Retrieve info
+    * Logout
+
+ * teacher service
+    * Create teacher
+    * Login teacher
+    * Retrieve info
+    * Logout
+
+ * Helpers
+    * Check Password match
+ * Constants
+ * Network constant
+ * Codebar service
+ * Message service
+ * setting
 
 #### Data models
-* [list all Firebase data models your app will need]
+* Teacher: 
+ * Name
+ * Username
+ * Email
+ * Phone number
+ * uid
+ * List of courses
+ * Create new class
+Generate attendance code
+Student
+Student info:
+Name
+Username
+Email
+Phone number
+Uid
+
+Material :
+List of classes
+List of attendance by class
+attendance( a list of dictionary attendance)
+Course
+Course info:
+Course description
+Course uid
+Teacher Info
+Course material
+List of post (post UID)
+List Student (student UID)
+Attendance
+Composition
+Date & time
+Present (Bool)
+Absent(bool)
+Late(bool)
+Classes
+Course
+attendance
+
 
 [Back to top ^](#)
 
