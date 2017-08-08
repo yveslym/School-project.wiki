@@ -72,10 +72,10 @@ The app will have an easy to use interface.
    * Email and password text field
    * Username text field
    * Verification password text field
-   * email alert label and wrongPWAlert label
+   * email alert label and wrong Password alert label
    * Method to check if password and verification password match
  * Welcome view controller
- * homePage view controller
+ * HomePage view controller
  * HomePage table View Controller
  * sidebar view Controller
  * Message View Controller
@@ -147,7 +147,7 @@ The app will have an easy to use interface.
 ---
 
 ### MVP Milestones
-The first workable apps will contains feature such as:
+The first workable apps will contain features such as:
 * Login / Reg page
 * Home page
   * Announcement as feed
@@ -161,17 +161,28 @@ The first workable apps will contains feature such as:
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+* Monday:Implement login/registration logic and view controller
+Implement all models logic 
+
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Implement home page
+Home page table view controller
+Home page post
+Implement home page post logic
+
 
 #### Week 3
-* [goals for the week]
+* Design and implement sidebar Menu
+Implement and design course list
+Implement the logic of barcode and design:
+Student check in
+Generate barcode (teacher side)
+
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Design Add and create course view
 
 #### Week 5
 _starting the polish_
