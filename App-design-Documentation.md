@@ -110,43 +110,36 @@ The app will have an easy to use interface.
 
 #### Data models
 * Teacher: 
- * Name
- * Username
- * Email
- * Phone number
- * uid
- * List of courses
- * Create new class
-Generate attendance code
-Student
-Student info:
-Name
-Username
-Email
-Phone number
-Uid
-
-Material :
-List of classes
-List of attendance by class
-attendance( a list of dictionary attendance)
-Course
-Course info:
-Course description
-Course uid
-Teacher Info
-Course material
-List of post (post UID)
-List Student (student UID)
-Attendance
-Composition
-Date & time
-Present (Bool)
-Absent(bool)
-Late(bool)
-Classes
-Course
-attendance
+  * Name
+  * Username
+  * Email
+  * Phone number
+  * Uid
+  * List of courses
+  * Create new class
+  * Generate attendance code
+* Student
+  * Name
+  * Username
+  * Email
+  * Phone number
+  * Uid
+  * List of classes
+* attendance
+* Course
+  * Course description
+  * Course uid
+  * Teacher Info
+  * List Student (student UID)
+* Attendance
+  * Date & time
+  * Present (Bool)
+  * Absent(bool)
+  * Late(bool)
+* Classes
+  * Course
+  * Attendance
+  * Post
 
 
 [Back to top ^](#)
@@ -154,7 +147,17 @@ attendance
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+The first workable apps will contains feature such as:
+* Login / Reg page
+* Home page
+  * Announcement as feed
+  * Sidebar menu
+* Course list
+* Check in page/ generate code
+* Add student (teacher side)
+* Create course (teacher side)
+* Add course (Student side)
+
 
 #### Week 1
 _planning your app_
