@@ -163,14 +163,18 @@ The first workable apps will contain features such as:
 _planning your app_
 * Monday:Implement login/registration logic and view controller
 Implement all models logic 
-
+Tuesday: implement HomePage and Post
+Wednesday: sidebar menu
+Thursday: implement bar code
+Friday:
 
 #### Week 2
-_finishing a usable build_
-* Implement home page
-Home page table view controller
-Home page post
-Implement home page post logic
+Monday:
+Tuesday: 
+Wednesday:
+Thursday: 
+Friday: SHIP IT!!
+
 
 
 #### Week 3
@@ -179,17 +183,5 @@ Implement and design course list
 Implement the logic of barcode and design:
 Student check in
 Generate barcode (teacher side)
-
-
-#### Week 4
-* Design Add and create course view
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
